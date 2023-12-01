@@ -1,21 +1,30 @@
-[Chocolatey](https://chocolatey.org/install)
 
-Downloads
+Chris Titus Tech's Windows Utility
 
-choco install choco-upgrade-all-at-startup - [choco upgrade all at](https://community.chocolatey.org/packages/choco-upgrade-all-at) - [Update Every Software on Your PC at Once! (Chocolatey Guide)](https://www.youtube.com/watch?v=bErJfGepzcM)
+Launch Command:
 
-choco install Brave -y 
-choco install Brave Dev -y 
-choco install Brave Beta -y 
-choco install Brave Nighty -y 
-choco install IObit Malware -y 
-choco install SystemCare -y 
-choco install LibreOffice -y 
-choco install CCleaner -y 
-choco install Everything -y
-choco install Firefkox -y
-choco install Firefkox Beta -y
-choco install Firefkox Dev-y
-choco install Browser-Nightl -y
-choco install Firefox Developer Edition -y
+`iwr -useb https://christitus.com/win | iex`
+
+or by executing:
+
+`irm https://christitus.com/win | iex`
+
+7Zip
+Brave
+BC Uninstaller
+Everything Search
+Shell
+
+-------
+
+Winget
+
+winget install -e --id BleachBit.BleachBit
+
+winget install -e --id IObit.AdvancedSystemCare
+winget install -e --id IObit.DriverBooster
+winget install -e --id IObit.MalwareFighter
+
+--------
+
 
