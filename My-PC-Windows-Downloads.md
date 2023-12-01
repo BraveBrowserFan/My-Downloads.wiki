@@ -9,12 +9,12 @@ or by executing:
 
 `irm https://christitus.com/win | iex`
 
-7Zip
-Brave
-BC Uninstaller
-Everything Search
+* 7Zip
+* Brave
+* BC Uninstaller
+* Everything Search
 `https://www.youtube.com/watch?v=6Xg-BRA3rgQ`(custom Everything Search)
-Shell
+* Shell
 
 -------
 
