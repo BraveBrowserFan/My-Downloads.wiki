@@ -13,6 +13,7 @@ or by executing:
 Brave
 BC Uninstaller
 Everything Search
+`https://www.youtube.com/watch?v=6Xg-BRA3rgQ`(custom Everything Search)
 Shell
 
 -------
