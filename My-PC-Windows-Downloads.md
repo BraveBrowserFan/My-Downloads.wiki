@@ -20,11 +20,11 @@ or by executing:
 
 Winget
 
-winget install -e --id BleachBit.BleachBit
+* winget install -e --id BleachBit.BleachBit
 
-winget install -e --id IObit.AdvancedSystemCare
-winget install -e --id IObit.DriverBooster
-winget install -e --id IObit.MalwareFighter
+* winget install -e --id IObit.AdvancedSystemCare
+* winget install -e --id IObit.DriverBooster
+* winget install -e --id IObit.MalwareFighter
 
 --------
 
