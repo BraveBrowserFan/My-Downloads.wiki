@@ -18,6 +18,9 @@ or by executing:
 
 -------
 
+`https://github.com/Fleex255/PolicyPlus`
+-------
+
 Winget
 
 * winget install -e --id BleachBit.BleachBit
