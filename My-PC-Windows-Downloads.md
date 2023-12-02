@@ -18,9 +18,6 @@ or by executing:
 
 -------
 
-`https://github.com/Fleex255/PolicyPlus`
--------
-
 Winget
 
 * winget install -e --id BleachBit.BleachBit
@@ -29,6 +26,7 @@ Winget
 * winget install -e --id IObit.DriverBooster
 * winget install -e --id IObit.MalwareFighter
 
---------
+-------
 
+`https://github.com/Fleex255/PolicyPlus`
 
