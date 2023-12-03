@@ -13,6 +13,8 @@ or by executing:
 
 * 7Zip
 * Brave
+* Brave Beta
+* Brave Nightly
 * BC Uninstaller
 * Everything Search
 `https://www.youtube.com/watch?v=6Xg-BRA3rgQ`(custom Everything Search)
