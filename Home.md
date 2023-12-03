@@ -12,9 +12,6 @@ or by executing:
 `irm https://christitus.com/win | iex`
 
 * 7Zip
-* Brave
-* Brave Beta
-* Brave Nightly
 * BC Uninstaller
 * Everything Search
 `https://www.youtube.com/watch?v=6Xg-BRA3rgQ`(custom Everything Search)
@@ -25,7 +22,9 @@ or by executing:
 Winget
 
 * winget install -e --id BleachBit.BleachBit
-
+* winget install Brave
+* winget install Brave Beta
+* winget install Brave Nightly
 * winget install IObit.AdvancedSystemCare
 * winget install IObit.DriverBooster
 * winget install IObit.MalwareFighter
