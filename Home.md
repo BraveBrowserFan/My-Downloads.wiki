@@ -24,9 +24,11 @@ Winget
 
 * winget install -e --id BleachBit.BleachBit
 
-* winget install -e --id IObit.AdvancedSystemCare
-* winget install -e --id IObit.DriverBooster
-* winget install -e --id IObit.MalwareFighter
+* winget install IObit.AdvancedSystemCare
+* winget install IObit.DriverBooster
+* winget install IObit.MalwareFighter
+* winget install wingetui
+
 
 -------
 
