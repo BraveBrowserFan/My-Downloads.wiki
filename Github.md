@@ -28,6 +28,18 @@ Brave ISO
 
 `https://github.com/brave/brave-ios`
 
+Open Shell Home
+
+`https://open-shell.github.io/Open-Shell-Menu/`
+
+Open-Shell-Menu
+
+`https://github.com/Open-Shell/Open-Shell-Menu`
+
+Winget CL
+
+`https://github.com/microsoft/winget-cli`
+
 WingetUI
 
 `https://github.com/marticliment/WingetUI`
