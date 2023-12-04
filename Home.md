@@ -1,37 +1,8 @@
 Welcome to the My-Downloads wiki!
 
+My WinGet Programs - WinStall `https://winstall.app/`
 
-Chris Titus Tech's Windows Utility
-
-Launch Command:
-
-`iwr -useb https://christitus.com/win | iex`
-
-or by executing:
-
-`irm https://christitus.com/win | iex`
-
-* 7Zip
-* BC Uninstaller
-* Everything Search
-`https://www.youtube.com/watch?v=6Xg-BRA3rgQ`(custom Everything Search)
-* Shell
-
--------
-
-Winget
-
-* winget install -e --id BleachBit.BleachBit
-* winget install Brave
-* winget install Brave Beta
-* winget install Brave Nightly
-* winget install IObit.AdvancedSystemCare
-* winget install IObit.DriverBooster
-* winget install IObit.MalwareFighter
-* winget install wingetui
-
-
--------
+winget install --id=Mozilla.Firefox.Nightly -e  && winget install --id=Mozilla.Firefox -e  && winget install --id=Mozilla.Firefox.ESR -e  && winget install --id=Brave.Brave -e  && winget install --id=Brave.Brave.Nightly -e  && winget install --id=BraveSoftware.BraveBrowser.Beta -e  && winget install --id=Brave.Brave.Beta -e  && winget install --id=Klocman.BulkCrapUninstaller -e  && winget install --id=BleachBit.BleachBit -e  && winget install --id=IObit.MalwareFighter -e  && winget install --id=IObit.AdvancedSystemCare -e  && winget install --id=IObit.DriverBooster -e  && winget install --id=voidtools.Everything -e  && winget install --id=stnkl.EverythingToolbar.Beta -e  && winget install --id=TheDocumentFoundation.LibreOffice -e  && winget install --id=SaferNetworking.SpybotAntiBeacon -e  && winget install --id=7zip.7zip -e  && winget install --id=Open-Shell.Open-Shell-Menu -e 
 
 `https://github.com/Fleex255/PolicyPlus`
 
