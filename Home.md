@@ -8,5 +8,5 @@ winget install --id=IObit.Uninstaller -e  && winget install --id=IObit.IObitUnlo
 
 -----
 
-`https://github.com/builtbybel/Appcopier`
-`https://github.com/builtbybel/Appcopier/releases`
+* `https://github.com/builtbybel/Appcopier`
+* `https://github.com/builtbybel/Appcopier/releases`
