@@ -6,3 +6,6 @@ winget install --id=IObit.Uninstaller -e  && winget install --id=IObit.IObitUnlo
 
 `https://github.com/Fleex255/PolicyPlus`
 
+-----
+
+[Appcopier](https://github.com/builtbybel/Appcopier)
