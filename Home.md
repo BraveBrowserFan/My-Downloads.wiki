@@ -13,4 +13,6 @@ winget install --id=IObit.Uninstaller -e  && winget install --id=IObit.IObitUnlo
 
 * `https://www.microsoft.com/software-download/windows11` (How to Repair Windows 11 Without Losing Data or Programs at `https://www.youtube.com/watch?v=Xp48T0HLo2s`
 
+-----
+
 I use [Arc Browser](https://arc.net/) - Windows 11 for my every day browser. Arc has space and pin tabs on the sidebar. all in one without tabs on top of the browser. Even whsat else is great is having no ads on twitch tv channels when you first go on there channels. 
