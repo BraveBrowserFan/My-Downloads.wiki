@@ -2,7 +2,7 @@ Welcome to the My-Downloads wiki!
 
 My WinGet Programs - WinStall `https://winstall.app/` and WinGet Run `https://winget.run/`
 
-winget install --id=IObit.Uninstaller -e  && winget install --id=IObit.IObitUnlocker -e  && winget install --id=IObit.MalwareFighter -e  && winget install --id=IObit.AdvancedSystemCare -e  && winget install --id=Klocman.BulkCrapUninstaller -e  && winget install --id=BleachBit.BleachBit -e  && winget install --id=IObit.DriverBooster -e  && winget install --id=voidtools.Everything.Alpha -e  && winget install --id=TheDocumentFoundation.LibreOffice -e  && winget install --id=SaferNetworking.SpybotAntiBeacon -e  && winget install --id=SUPERAntiSpyware.SUPERAntiSpyware -e  && winget install --id=7zip.7zip -e  && winget install --id=Open-Shell.Open-Shell-Menu -e  && winget install --id=stnkl.EverythingToolbar -e  && winget install --id=voidtools.Everything -e 
+winget install -e --id IObit.AdvancedSystemCare;winget install -e --id Klocman.BulkCrapUninstaller;winget install -e --id IObit.DriverBooster;winget install -e --id voidtools.Everything;winget install -e --id IObit.MalwareFighter;winget install -e --id IObit.Uninstaller;winget install -e --id TheDocumentFoundation.LibreOffice;winget install -e --id Bitwarden.Bitwarden
 
 `https://github.com/Fleex255/PolicyPlus`
 
