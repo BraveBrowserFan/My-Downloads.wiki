@@ -6,7 +6,6 @@ winget install -e --id IObit.AdvancedSystemCare;winget install -e --id Klocman.B
 
 `https://github.com/Fleex255/PolicyPlus`
 -----
-* [The Ultimate Windows Utility](https://christitus.com/windows-tool/#install)
 
 * [Appcopier](https://github.com/builtbybel/Appcopier)
 * [Appcopier- releases](https://github.com/builtbybel/Appcopier/releases)
