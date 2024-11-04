@@ -4,7 +4,7 @@ My WinGet Programs - WinStall `https://winstall.app/` and WinGet Run `https://wi
 
 winget install -e --id IObit.AdvancedSystemCare;winget install -e --id Klocman.BulkCrapUninstaller;winget install -e --id IObit.DriverBooster;winget install -e --id voidtools.Everything;winget install -e --id IObit.MalwareFighter;winget install -e --id IObit.Uninstaller;winget install -e --id TheDocumentFoundation.LibreOffice;winget install -e --id Bitwarden.Bitwarden
 
-`https://github.com/Fleex255/PolicyPlus`
+* `https://github.com/Fleex255/PolicyPlus`
 -----
 
 * [Appcopier](https://github.com/builtbybel/Appcopier)
