@@ -8,5 +8,7 @@
 
 [kilObit - Tutorials and Tech Tips](https://kil0bit.blogspot.com/)
 
+[Privacy Tests - Browsers](https://privacytests.org/)
+
 [Twit Community](https://www.twit.community)
 
