@@ -4,7 +4,7 @@
 
 [Github - Brave Browser Search](https://github.com/search?q=brave+browser&type=code)
 
-[Github - Firefox Browser Search](https://github.com/search?q=Firefox+Browser&type=code)
+[Github - Firefox Browser Search](https://github.com/search?q=Firefox&type=code)
 
 [kilObit - Tutorials and Tech Tips](https://kil0bit.blogspot.com/)
 
