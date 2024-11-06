@@ -2,7 +2,7 @@
 
 [Github - Chris Titus Tech](https://github.com/ChrisTitusTech)
 
-[Github - Brave Browser Search](https://github.com/search?q=brave+browser&type=code)
+[Github - Brave Browser Search](https://github.com/search?q=brave&type=code)
 
 [Github - Firefox Browser Search](https://github.com/search?q=Firefox&type=code)
 
