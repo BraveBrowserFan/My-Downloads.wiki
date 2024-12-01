@@ -12,5 +12,7 @@
 
 [Privacy Tests - Browsers](https://privacytests.org/)
 
+[Support Mozilla](https://support.mozilla.org/en-US/)
+
 [Twit Community](https://www.twit.community)
 
