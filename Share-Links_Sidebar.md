@@ -1,5 +1,9 @@
 [Arc Browser](https://arc.net)
 
+[Firefox - Bugzilla Mozilla](https://bugzilla.mozilla.org/home)
+
+[Firefox - Support Mozilla](https://support.mozilla.org/en-US/)
+
 [Github - Chris Titus Tech](https://github.com/ChrisTitusTech)
 
 [Github - Brave Browser](https://github.com/brave/brave-browser)
@@ -11,8 +15,6 @@
 [kilObit - Tutorials and Tech Tips](https://kil0bit.blogspot.com/)
 
 [Privacy Tests - Browsers](https://privacytests.org/)
-
-[Support Mozilla](https://support.mozilla.org/en-US/)
 
 [Twit Community](https://www.twit.community)
 
