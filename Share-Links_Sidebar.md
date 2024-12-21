@@ -20,4 +20,4 @@
 
 [Twit Community](https://www.twit.community)
 
-[Zen Browser](https://zen-browser.app/) - [Github - Zen Browser](https://github.com/zen-browser/desktop) [Github - Zen Browser - Report Broken Site](https://github.com/zen-browser/desktop/issues/)
+[Zen Browser](https://zen-browser.app/) - [Github - Zen Browser](https://github.com/zen-browser/desktop) - [Github - Zen Browser - Report Broken Site](https://github.com/zen-browser/desktop/issues/)
