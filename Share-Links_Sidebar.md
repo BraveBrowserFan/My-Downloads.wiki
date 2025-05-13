@@ -6,6 +6,8 @@
 
 [Firefox - Support Mozilla](https://support.mozilla.org/en-US/)
 
+[greasyfork - vidsrc-tmdb-imdb-integration](https://greasyfork.org/en/scripts/507209-vidsrc-tmdb-imdb-integration)
+
 [Github - Chris Titus Tech](https://github.com/ChrisTitusTech)
 
 [Github - Brave Browser](https://github.com/brave/brave-browser)
