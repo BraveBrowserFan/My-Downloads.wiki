@@ -6,8 +6,6 @@
 
 [Firefox - Support Mozilla](https://support.mozilla.org/en-US/)
 
-[greasyfork - vidsrc-tmdb-imdb-integration](https://greasyfork.org/en/scripts/507209-vidsrc-tmdb-imdb-integration)
-
 [Github - Chris Titus Tech](https://github.com/ChrisTitusTech)
 
 [Github - Brave Browser](https://github.com/brave/brave-browser)
@@ -16,7 +14,11 @@
 
 [Github - Firefox Browser Search](https://github.com/search?q=Firefox&type=code)
 
+[IMDB to Vidsrc](https://greasyfork.org/en/scripts/475954-imdb-to-vidsrc)
+
 [kilObit - Tutorials and Tech Tips](https://kil0bit.blogspot.com/)
+
+[IMDB to Vidsrc](https://greasyfork.org/en/scripts/475954-imdb-to-vidsrc)
 
 [Privacy Tests - Browsers](https://privacytests.org/)
 
