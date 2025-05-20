@@ -1,7 +1,5 @@
 [Arc Browser](https://arc.net)
 
-[AutoSpamcop](https://greasyfork.org/en/scripts/382291-autospamcop)
-
 [Axorax/Awesome-Free-Apps](https://github.com/Axorax/awesome-free-apps?tab=readme-ov-file)
 
 [Firefox - Bugzilla Mozilla](https://bugzilla.mozilla.org/home)
@@ -16,11 +14,7 @@
 
 [Github - Firefox Browser Search](https://github.com/search?q=Firefox&type=code)
 
-[IMDB to Vidsrc](https://greasyfork.org/en/scripts/475954-imdb-to-vidsrc)
-
 [kilObit - Tutorials and Tech Tips](https://kil0bit.blogspot.com/)
-
-[IMDB to Vidsrc](https://greasyfork.org/en/scripts/475954-imdb-to-vidsrc)
 
 [Privacy Tests - Browsers](https://privacytests.org/)
 
