@@ -1,5 +1,7 @@
 [Arc Browser](https://arc.net)
 
+[AutoSpamcop](https://greasyfork.org/en/scripts/382291-autospamcop)
+
 [Axorax/Awesome-Free-Apps](https://github.com/Axorax/awesome-free-apps?tab=readme-ov-file)
 
 [Firefox - Bugzilla Mozilla](https://bugzilla.mozilla.org/home)
