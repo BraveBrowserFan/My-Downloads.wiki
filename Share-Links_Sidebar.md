@@ -20,4 +20,6 @@
 
 [Twit Community](https://www.twit.community)
 
+[The New Oil](https://thenewoil.org/en/)
+
 [Zen Browser](https://zen-browser.app/) - [Github - Zen Browser](https://github.com/zen-browser/desktop) - [Github - Zen Browser - Report Broken Site](https://github.com/zen-browser/desktop/issues/) - [Zen Dev](https://zed.dev/), [Zed Industries - Zed Discussions](https://github.com/zed-industries/zed/discussions)
