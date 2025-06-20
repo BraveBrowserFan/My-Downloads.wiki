@@ -11,8 +11,9 @@ My Addons
 [Trim: IMDB Ratings on Netflix and Prime Video](https://chromewebstore.google.com/detail/trim-imdb-ratings-on-netf/lpgajkhkagnpdjklmpgjeplmgffnhhjj)
 
 [uBlock Origin](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
+
 [User-Agent-Switcher](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
-[User-Agent Switcher for Chrome](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg?utm_source=item-share-cb)
+[User-Agent Switcher for Chrome]
 
 [W.A.R. Links Checker Premium](http://usa.x10host.com/mybb/showthread.php?tid=23)
 
