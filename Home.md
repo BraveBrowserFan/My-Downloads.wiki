@@ -14,6 +14,8 @@ My Addons
 
 [User-Agent-Switcher](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
 
+[UniGetUI](https://github.com/marticliment/UniGetUI?ref=winstall)
+
 [W.A.R. Links Checker Premium](http://usa.x10host.com/mybb/showthread.php?tid=23)
 
 My WinGet Programs - WinStall `https://winstall.app/` and WinGet Run `https://winget.run/`
