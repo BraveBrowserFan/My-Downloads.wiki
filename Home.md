@@ -12,9 +12,9 @@ My Addons
 
 [uBlock Origin](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
 
-[User-Agent-Switcher](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
-
 [UniGetUI](https://github.com/marticliment/UniGetUI?ref=winstall)
+
+[User-Agent-Switcher](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
 
 [W.A.R. Links Checker Premium](http://usa.x10host.com/mybb/showthread.php?tid=23)
 
