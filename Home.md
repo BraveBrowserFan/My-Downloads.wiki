@@ -12,8 +12,6 @@ My Addons
 
 [uBlock Origin](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm)
 
-[UniGetUI](https://github.com/marticliment/UniGetUI?ref=winstall)
-
 [User-Agent-Switcher](https://chromewebstore.google.com/detail/user-agent-switcher-for-c/djflhoibgkdhkhhcedjiklpkjnoahfmg)
 
 [W.A.R. Links Checker Premium](http://usa.x10host.com/mybb/showthread.php?tid=23)
@@ -29,5 +27,7 @@ winget install -e --id IObit.AdvancedSystemCare;winget install -e --id Klocman.B
 * [Appcopier- releases](https://github.com/builtbybel/Appcopier/releases)
 
 * `https://www.microsoft.com/software-download/windows11` (How to Repair Windows 11 Without Losing Data or Programs at `https://www.youtube.com/watch?v=Xp48T0HLo2s`
+
+* [UniGetUI](https://github.com/marticliment/UniGetUI?ref=winstall)
 
 -----
