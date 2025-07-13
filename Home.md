@@ -21,8 +21,7 @@ Install multiple programs using the [WinStall](https://winstall.app/) or [WinGet
 
 📦 WinGet Install Commands:
 powershell
-Copy
-Edit
+
 winget install -e --id Brave.Brave.Nightly
 winget install -e --id Brave.Brave.Beta
 winget install -e --id Brave.Brave
