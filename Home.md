@@ -18,7 +18,7 @@ My Addons
 
 My WinGet Programs - WinStall `https://winstall.app/` and WinGet Run `https://winget.run/`
 
-winget install -e --id Brave.Brave.Nightly;winget install -e --id Brave.Brave.Beta;winget install -e --id Brave.Brave;winget install -e --id IObit.Uninstaller;winget install -e --id IObit.MalwareFighter;winget install -e --id BleachBit.BleachBit;winget install -e --id IObit.DriverBooster;winget install -e --id voidtools.Everything;winget install -e --id TheDocumentFoundation.LibreOffice
+winget install -e --id Brave.Brave.Nightly;winget install -e --id Brave.Brave.Beta;winget install -e --id Brave.Brave;winget install -e --id IObit.Uninstaller;winget install -e --id IObit.MalwareFighter;winget install -e --id IObit.DriverBooster;winget install -e --id voidtools.Everything;winget install -e --id TheDocumentFoundation.LibreOffice
 
 * `https://github.com/Fleex255/PolicyPlus`
 -----
