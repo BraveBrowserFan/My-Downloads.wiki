@@ -29,8 +29,11 @@ winget install -e --id IObit.MalwareFighter
 winget install -e --id IObit.DriverBooster
 winget install -e --id voidtools.Everything
 winget install -e --id TheDocumentFoundation.LibreOffice
+
 🔧 System Tools and Utilities
+
 PolicyPlus
+
 GitHub: [Fleex255/PolicyPlus](https://github.com/Fleex255/PolicyPlus)
 A better Local Group Policy Editor for all Windows editions
 
