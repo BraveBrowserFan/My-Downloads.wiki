@@ -20,7 +20,6 @@ W.A.R. Links Checker Premium – Checks the safety/status of links
 Install multiple programs using the [WinStall](https://winstall.app/) or [WinGet Run](https://winget.run/) repositories
 
 📦 WinGet Install Commands:
-powershell
 
 winget install -e --id Brave.Brave.Nightly
 winget install -e --id Brave.Brave.Beta
