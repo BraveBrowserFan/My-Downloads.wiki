@@ -1,5 +1,7 @@
 📁 Welcome to the My-Downloads Wiki
+
 🔌 My Addons (Browser Extensions)
+
 AdGuard AdBlocker – Advanced ad blocking and privacy protection
 
 Bitwarden Password Manager – Secure password management
