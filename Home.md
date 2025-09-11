@@ -27,6 +27,7 @@ winget install -e --id Brave.Brave
 winget install -e --id IObit.Uninstaller
 winget install -e --id IObit.MalwareFighter
 winget install -e --id IObit.DriverBooster
+winget install -e --id FilesCommunity.Files
 winget install -e --id voidtools.Everything
 winget install -e --id TheDocumentFoundation.LibreOffice
 
